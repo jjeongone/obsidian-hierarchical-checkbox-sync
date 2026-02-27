@@ -1,0 +1,12 @@
+{
+  "id": "hierarchical-checkbox-sync",
+  "name": "Hierarchical Checkbox Sync",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Automatically sync parent checkbox states with their nested children.",
+  "author": "Jeongwon Choi",
+  "authorUrl": "https://obsidian.md",
+  "isDesktopOnly": false,
+  "js": "main.js",
+  "main": "main.js"
+}
